@@ -1,5 +1,5 @@
 import { Flex, Box, Text, TextInput } from '@sanity/ui'
-import styled from 'styled-components'
+import { styled } from 'styled-components'
 import { CustomInput } from './CustomInput'
 import type { ObjectInputProps } from 'sanity'
 
